@@ -5,9 +5,9 @@ title: AlmaznyjVPN
 
 # AlmaznyjVPN
 
-Self-hosted VPN client for iOS, Android, Android TV, macOS, Windows,
-and Linux. Bring your own server — WireGuard, AmneziaWG, OLCRTC, or
-SSH SOCKS5.
+Multi-protocol VPN client for iOS, Android, Android TV, macOS, Windows,
+and Linux. Bring your own server — WireGuard, AmneziaWG, OLCRTC, XRAY, 
+SSH SOCKS5 and more.
 
 - No logs, no tracking, no third-party SDKs.
 - Open protocols, no proprietary servers required.
