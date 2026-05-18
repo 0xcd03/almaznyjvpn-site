@@ -31,7 +31,7 @@ VPN servers. The App lets you import a VPN configuration (for example,
 a WireGuard, AmneziaWG, or OLCRTC profile) and establish an encrypted
 tunnel to a server of your choice.
 
-Contact: **[support@almaznyjvpn.click](mailto:support@almaznyjvpn.click)**
+Contact: **[support@almaznyj.click](mailto:support@almaznyj.click)**
 
 ## 2. Data we do NOT collect
 
@@ -103,7 +103,7 @@ tunnel locally on your device; they do not transmit your data to us.
 The App is not directed at children under the age of 13. We do not
 knowingly collect data from children. If you believe a child has
 provided us with information, please contact
-[support@almaznyjvpn.click](mailto:support@almaznyjvpn.click) and we
+[support@almaznyj.click](mailto:support@almaznyj.click) and we
 will remove it.
 
 ## 8. Your rights
@@ -119,7 +119,7 @@ another jurisdiction with privacy regulations, you have the right to:
 - Lodge a complaint with your local data protection authority.
 
 To exercise any of these rights, contact
-[support@almaznyjvpn.click](mailto:support@almaznyjvpn.click).
+[support@almaznyj.click](mailto:support@almaznyj.click).
 We will respond within 30 days.
 
 ## 9. Security
@@ -143,4 +143,4 @@ published. Material changes will be communicated within the App.
 
 Questions about this Privacy Policy or our data practices:
 
-**[support@almaznyjvpn.click](mailto:support@almaznyjvpn.click)**
+**[support@almaznyj.click](mailto:support@almaznyj.click)**

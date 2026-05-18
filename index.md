@@ -21,4 +21,4 @@ SSH SOCKS5.
 
 For bug reports, feature requests, or privacy questions:
 
-**[support@almaznyjvpn.click](mailto:support@almaznyjvpn.click)**
+**[support@almaznyj.click](mailto:support@almaznyj.click)**
