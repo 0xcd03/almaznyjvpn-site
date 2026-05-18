@@ -1,6 +1,6 @@
-# almaznyjvpn-site
+# almaznyj-site
 
-Static site for [almaznyjvpn.click](https://almaznyjvpn.click).
+Static site for [almaznyj.click](https://almaznyj.click).
 Hosted on GitHub Pages, theme: `jekyll-theme-minimal`.
 
 ## Pages
@@ -19,4 +19,4 @@ bundle exec jekyll serve --livereload
 ## Deploy
 
 Auto-deploys from `main` via GitHub Pages. Custom domain via `CNAME`
-file at repo root (`almaznyjvpn.click`).
+file at repo root (`almaznyj.click`).
